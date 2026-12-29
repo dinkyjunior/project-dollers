@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:54:40Z",
-  "retrievedAt": "2026-12-28T18:54:37Z",
-  "snapshotSha256CanonicalJson": "28cfa55d8bafbd90bf8e476c8ab96700df8a0b33aa0e7809fbb81ad3e96380b6",
+  "generatedAt": "2026-12-29T02:20:13Z",
+  "retrievedAt": "2026-12-29T02:20:08Z",
+  "snapshotSha256CanonicalJson": "b46da0801e510625ab0ca72bd806341710686f47132555741441dc85225bc6d9",
   "sources": [
     {
       "id": "nflverse_games",
@@ -10,12 +10,12 @@
       "provider": "nflverse",
       "required": true,
       "httpStatus": 200,
-      "etag": "\"4a0b6c9420fad9a2662f85ce7a6c26d86af7104dd7ee1b0124cc94aa53150dac\"",
+      "etag": "\"0690d50a6b16ebc3d8ddbc9f79e205664c5d47c5222f47ffe575735a43c92f02\"",
       "lastModified": null,
-      "retrievedAt": "2026-12-28T18:54:37Z",
+      "retrievedAt": "2026-12-29T02:20:08Z",
       "status": "verified",
-      "sha256": "aafdb68d32dca91eea60b48d7052af770a002108136a820e5d09aefcb7b31b89",
-      "bytes": 2197923
+      "sha256": "a2c1117f5b984a0bcb05182ec1428d1c47ef31f652c56b7ef587879b2e098828",
+      "bytes": 2197863
     },
     {
       "id": "nflverse_teams",
@@ -25,7 +25,7 @@
       "httpStatus": 200,
       "etag": "\"0x8DE8C1878E14FA9\"",
       "lastModified": "Fri, 27 Mar 2026 15:49:46 GMT",
-      "retrievedAt": "2026-12-28T18:54:37Z",
+      "retrievedAt": "2026-12-29T02:20:08Z",
       "status": "verified",
       "sha256": "4eab559fcf89cb4eaf61cb63a88abc47b01b6c9049187c59f3efe95888c3d048",
       "bytes": 18919
@@ -38,7 +38,7 @@
       "httpStatus": 200,
       "etag": "\"0x8DF65049CE60D07\"",
       "lastModified": "Mon, 28 Dec 2026 17:04:19 GMT",
-      "retrievedAt": "2026-12-28T18:54:37Z",
+      "retrievedAt": "2026-12-29T02:20:08Z",
       "status": "verified",
       "sha256": "3c447cd00dd018c352b9d45ff4a188f0d48b7f87b0ed5a1517a28a51ccab8d63",
       "bytes": 1018114
@@ -51,7 +51,7 @@
       "httpStatus": 200,
       "etag": "\"0x8DF64C9B27D019E\"",
       "lastModified": "Mon, 28 Dec 2026 10:02:35 GMT",
-      "retrievedAt": "2026-12-28T18:54:37Z",
+      "retrievedAt": "2026-12-29T02:20:08Z",
       "status": "verified",
       "sha256": "f46ff482ec3e02e49e352c87062141c775fd8ca0de1a54cacd0d3a1085083aea",
       "bytes": 7367340
@@ -64,7 +64,7 @@
       "httpStatus": 200,
       "etag": "\"0x8DF65043C0E105F\"",
       "lastModified": "Mon, 28 Dec 2026 17:01:37 GMT",
-      "retrievedAt": "2026-12-28T18:54:38Z",
+      "retrievedAt": "2026-12-29T02:20:09Z",
       "status": "verified",
       "sha256": "43dfbba0a328f6d75e176f35be6baf1d1aa1711dff22bc1fc8b558622646538e",
       "bytes": 92875889
@@ -77,7 +77,7 @@
       "httpStatus": 200,
       "etag": "\"0x8DF650436F8E243\"",
       "lastModified": "Mon, 28 Dec 2026 17:01:28 GMT",
-      "retrievedAt": "2026-12-28T18:54:38Z",
+      "retrievedAt": "2026-12-29T02:20:08Z",
       "status": "verified",
       "sha256": "a72b54a397aa401d3953416320d3ad1fd12f8cbd8037893adaeffa576eff279e",
       "bytes": 596459
@@ -90,10 +90,10 @@
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "retrievedAt": "2026-12-28T18:54:41Z",
+      "retrievedAt": "2026-12-29T02:20:13Z",
       "status": "verified",
-      "sha256": "9bf75cdba00601a19350c558a4b81afc6712a11060dfd4c0076c27d422919d38",
-      "bytes": 447786
+      "sha256": "aa9f1d519c8529ed91f00bfc09817fc8eeabc92e98485e2919d961ae2ba74ff3",
+      "bytes": 428232
     },
     {
       "id": "espn_steelers_roster",
@@ -103,10 +103,23 @@
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "retrievedAt": "2026-12-28T18:54:41Z",
+      "retrievedAt": "2026-12-29T02:20:13Z",
       "status": "verified",
-      "sha256": "e0b43764c33dc4eb991f9a585d9f015df42e65de39ff14cdc677d91a8130e8a5",
-      "bytes": 393938
+      "sha256": "b7eafb748e04f2f493122c529cfe467885d304bc0f7f954e89d24bed3fae6df3",
+      "bytes": 389395
+    },
+    {
+      "id": "espn_athlete_4426882",
+      "url": "https://site.api.espn.com/apis/common/v3/sports/football/nfl/athletes/4426882",
+      "provider": "ESPN",
+      "required": false,
+      "httpStatus": 200,
+      "etag": null,
+      "lastModified": null,
+      "retrievedAt": "2026-12-29T02:20:14Z",
+      "status": "verified",
+      "sha256": "8ee566d53b9cddcc64ba9af2d83300136b6632d3a2e833af07609acf8c80bbc7",
+      "bytes": 90239
     },
     {
       "id": "nflverse_player_stats_2005",
@@ -429,7 +442,7 @@
         "nflverse_roster"
       ],
       "season": 2026,
-      "week": 16,
+      "week": 17,
       "note": "Current retained roster: active, reserve and practice squad; cut players excluded."
     },
     "playerStats": {
@@ -477,12 +490,12 @@
       "note": "Kickoff converted from America/New_York with daylight saving. Fixture records are entering each week; future records reflect latest completed week, not predictions."
     },
     "injuries": {
-      "status": "verified",
+      "status": "unavailable",
       "sourceIds": [
         "nflverse_injuries"
       ],
       "season": 2026,
-      "week": 16,
+      "week": 17,
       "note": "Practice participation and report status are separate. Blank report status is unavailable; absent player does not mean healthy. Confirmed game-day inactive list unavailable."
     },
     "depthChart": {
@@ -563,6 +576,7 @@
     "crossChecks": {
       "status": "partial",
       "sourceIds": [
+        "espn_athlete_4426882",
         "espn_steelers_roster",
         "nflverse_depth",
         "nflverse_games",
@@ -576,6 +590,7 @@
     "rosterVerification": {
       "status": "partial",
       "sourceIds": [
+        "espn_athlete_4426882",
         "espn_steelers_roster",
         "official_steelers_roster"
       ],
@@ -653,7 +668,7 @@
     "rosterCount": 83,
     "activeRosterCount": 48,
     "season": 2026,
-    "currentWeek": 16,
+    "currentWeek": 17,
     "throughWeek": 16,
     "featured": [
       "Jaylen Warren",
@@ -674,7 +689,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -684,13 +699,13 @@
         "field": "rosterStatus",
         "primary": "Active",
         "official": "Practice Squad",
-        "espn": "defense",
+        "espn": "practiceSquad",
         "note": "Official current category differs from the primary release; categories retain their source wording.",
         "sourceIds": [
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -706,7 +721,24 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
+        "retained": false,
+        "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
+      },
+      {
+        "playerId": "00-0040527",
+        "name": "Sebastian Castro",
+        "field": "membership",
+        "primary": "PIT",
+        "official": "No matched entry in complete current roster",
+        "espn": "No matched roster entry",
+        "note": "Current official and primary retained-roster membership differ; raw primary record and statistics remain preserved.",
+        "sourceIds": [
+          "official_steelers_roster",
+          "espn_steelers_roster",
+          "espn_athlete_4426882"
+        ],
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -722,7 +754,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -738,7 +770,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -754,7 +786,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -770,7 +802,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -786,7 +818,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -802,7 +834,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -818,7 +850,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -834,7 +866,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -850,7 +882,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -866,7 +898,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -882,7 +914,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -898,7 +930,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -914,7 +946,7 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       },
@@ -930,13 +962,13 @@
           "official_steelers_roster",
           "espn_steelers_roster"
         ],
-        "checkedAt": "2026-12-28T18:54:41Z",
+        "checkedAt": "2026-12-29T02:20:14Z",
         "retained": false,
         "action": "Primary record preserved; source conflict explicitly flagged for current-roster presentation."
       }
     ]
   },
-  "playerHistorySha256": "a2a6d714657f926cdfb209c859d62c0e5c46ac71d2080b0a94698518b2ac574a",
+  "playerHistorySha256": "32baeecd9a03e4a8c1c53de14e53ec1735b27382c43bb4afff9d4638c54db6bf",
   "playerHistoryValidation": {
     "status": "passed",
     "playerCount": 83,
@@ -977,15 +1009,16 @@
   "rosterVerification": {
     "status": "partial",
     "sourceIds": [
+      "espn_athlete_4426882",
       "espn_steelers_roster",
       "official_steelers_roster"
     ],
-    "confirmed": 68,
-    "disputed": 15,
+    "confirmed": 67,
+    "disputed": 16,
     "unavailable": 0,
     "retained": 0,
-    "officialRosterCount": 81,
-    "espnRosterCount": 83
+    "officialRosterCount": 80,
+    "espnRosterCount": 82
   },
   "sourcePolicy": "Public authorised datasets only; rejected sources are not bypassed. Required-source failure retains the preceding verified snapshot.",
   "refreshCommand": "python3 scripts/refresh-data.py",
